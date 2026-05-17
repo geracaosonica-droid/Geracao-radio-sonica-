@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geração Sônica - Envie sua Música</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Rádio 24h</a>
+        <a href="podcast.html">Podcast</a>
+        <a href="shows.html">Shows</a>
+        <a href="enviar.html" class="active">Enviar Música</a>
+    </nav>
+
+    <div class="app-container">
+        <h1>Envie sua Música</h1>
+        <h2>DIVULGUE SEU TRABALHO NA NOSSA GRADE</h2>
+
+        <form action="#" method="POST" enctype="multipart/form-data" onsubmit="alert('Música enviada com sucesso para avaliação!'); return false;">
+            <div class="form-group">
+                <label for="nome">Nome do Artista / Banda</label>
+                <input type="text" id="nome" required placeholder="Ex: Nome da Banda">
+            </div>
+            <div class="form-group">
+                <label for="musica">Nome da Faixa</label>
+                <input type="text" id="musica" required placeholder="Ex: Nome da Música">
+            </div>
+            <div class="form-group">
+                <label for="arquivo">Selecione o Arquivo (MP3 ou WAV)</label>
+                <input type="file" id="arquivo" accept="audio/*" required>
+            </div>
+            <button type="submit">Enviar para Curadoria</button>
+        </form>
+    </div>
+
+</body>
+</html>
+
